@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Camiguin Tours — Booking</title>
+<style>
+body {margin:0; font-family: Arial, sans-serif; background:#0a2f45; color:white;}
+header {display:flex; align-items:center; gap:15px; padding:20px; background:linear-gradient(90deg,#1e90ff,#00bfff); box-shadow:0 0 20px #1e90ff;}
+header img {width:60px; height:60px; border-radius:10px; object-fit:cover;}
+header h1 {margin:0; font-size:28px;}
+nav {background:#0b3d91; text-align:center; padding:12px;}
+nav a {color:#87cefa; text-decoration:none; margin:0 15px; font-weight:bold; font-size:16px;}
+nav a.active, nav a:hover {color:#fff; text-shadow:0 0 10px #00bfff;}
+.section {padding:40px 20px; text-align:center;}
+h2 {font-size:36px; text-shadow:0 0 15px #00bfff; margin-bottom:25px;}
+.form-box {max-width:500px; margin:auto; background:#08375a; padding:30px; border-radius:15px; border:1px solid #00bfff;}
+input, select, textarea {width:100%; padding:12px; margin:10px 0; border-radius:10px; border:none;}
+button {width:100%; padding:12px; background:#1e90ff; border:none; border-radius:10px; font-weight:bold; font-size:18px; cursor:pointer;}
+button:hover {background:#00bfff; box-shadow:0 0 15px #00bfff;}
+footer {text-align:center; padding:20px; background:#041f34; color:#87cefa; margin-top:40px;}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="images/logo.jpg" alt="Camiguin Tours Logo">
+    <h1> Camiguin Tours</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="packages.html">Packages</a>
+    <a href="booking.html" class="active">Booking</a>
+</nav>
+
+<div class="section">
+    <h2>Book Your Camiguin Adventure</h2>
+    <p>Fill out the form below to reserve your travel package.</p>
+</div>
+
+<div class="section form-box">
+    <form action="#" method="post">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="John Doe" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="+63 912 345 6789" required>
+
+        <label for="package">Select Package:</label>
+        <select id="package" name="package" required>
+            <option value="">--Choose a package--</option>
+            <option value="volcano">Volcano Adventure - ₱4,500</option>
+            <option value="white_island">White Island Escape - ₱3,200</option>
+            <option value="waterfalls">Waterfalls Tour - ₱3,800</option>
+            <option value="sunken_cemetery">Sunken Cemetery - ₱2,500</option>
+            <option value="hot_springs">Hot Springs Relaxation - ₱2,800</option>
+            <option value="island_hopping">Island Hopping Adventure - ₱5,000</option>
+        </select>
+
+        <label for="guests">Number of Guests:</label>
+        <input type="number" id="guests" name="guests" min="1" max="20" value="1" required>
+
+        <label for="notes">Additional Notes:</label>
+        <textarea id="notes" name="notes" placeholder="Any special requests or info..."></textarea>
+
+        <button type="submit">Submit Booking</button>
+    </form>
+</div>
+
+<footer>
+    © 2025  Camiguin Tours — All Rights Reserved
+</footer>
+
+</body>
+</html>
